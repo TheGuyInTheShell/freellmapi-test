@@ -8,7 +8,6 @@ services:
       - .env
     environment:
       NODE_ENV: production
-      PORT: 3001
       # Settings → Check for updates → "Update now". Only active when the
       # `autoupdate` profile below runs and WATCHTOWER_TOKEN is set in .env.
       FREELLMAPI_SELF_UPDATE_URL: http://watchtower:8080
